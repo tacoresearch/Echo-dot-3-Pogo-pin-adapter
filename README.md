@@ -1,5 +1,6 @@
 # Echo-dot-3-Pogo-pin-adapter
 3d printable pogo pin holder for 3rd gen Echo Dot (2019)
+for use with [techo5-dot](https://github.com/HuskerMinion/techo5-dot/tree/main#echo-dot-3rd-gen-2019)
 # 2x3 Pogo Pin Adapter
 Pins: .5mm 16mm long
 
