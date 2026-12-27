@@ -6,3 +6,7 @@
 
 Parametric OpenSCAD model for a 2x3 pogo pin test/programming adapter. holds 0.66 mm pogo pins over the PCB pads and anchors into the adjacent screw hole.
 
+Printed this on Crealty ender 3 with .4 mm nozel at .16 "Optimal" using 15% infill and a brim.
+
+To finish I had to use a 0.7mm pin vice (tiny drill) so that the pins all fit. then i soldered wires on the pins and super glued them in place.
+
